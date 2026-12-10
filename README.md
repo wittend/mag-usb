@@ -1,6 +1,6 @@
 # mag-usb
 
-Version: 0.0.9
+Version: 0.1.0
 
 Official documentation -- https://mag-usb.readthedocs.io/
 
@@ -38,10 +38,8 @@ Optional WebSocket support (vendored header-only library):
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DENABLE_WEBSOCKET=ON
 cmake --build build --target mag-usb
 ```
-
-CLion IDE (convenient if you happen to have it):
-- Open the project; CLion generates Debug and Release profiles under cmake-build-debug and cmake-build-release.
-- Build the target `mag-usb` from the chosen profile.
+### ***Important:*** 
+Copy the default config.toml from this project's root to the folder where the mag-usb executable will run.  Open this copied file with any text editor and enter your location metadata and connection metadata.
 
 ## Build (using Docker)
 Use socat to create a connection to the adapter. Then, start a container:
