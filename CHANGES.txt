@@ -1,5 +1,16 @@
 # CHANGES.txt
 ===========================================================
+# Date: 2026-12-10      # Version 0.1.0 (official release)
+#--------------------------------------------------------------------------
+- The program is now officially version 0.1.0. The version is set once in
+  CMakeLists.txt (project VERSION) and passed to the code as MAG_USB_VERSION,
+  so the -V output, the -O settings output and the MQTT configuration message
+  all report the same value.
+- Added an example config.toml to the project root. Copy it to the directory
+  where mag-usb runs (or to /etc/mag-usb/config.toml) and edit the location
+  and connection settings before use.
+
+===========================================================
 # Unreleased
 #--------------------------------------------------------------------------
 - MQTT topics are built from node_id: samples go to hamsci/mag/<node_id>/data,
@@ -71,6 +82,9 @@ Merge Pull Request from Michael Hauen and Claude (Thanks Michael!) to address oc
 #--------------------------------------------------------------------------
 Converting Grape2 version to work with any system with USB-2 ports.
 I2C calls targeting Pololu i2c rather than Raspberry Pi hardware.
+
+# All changes to the code are from the Grape2 branch or the Original rm3100-runMag code.
+#=======================================================================================
 
 # Date: 2025-05-25      # new version for more general usability
 #--------------------------------------------------------------------------

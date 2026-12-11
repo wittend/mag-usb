@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.22)
-project(mag-usb C)
+project(mag-usb VERSION 0.1.0 LANGUAGES C)
 
 # Enforce the C standard explicitly
 set(CMAKE_C_STANDARD 11)
@@ -37,7 +37,7 @@ target_link_libraries(mag-usb PRIVATE OpenSSL::SSL OpenSSL::Crypto)
 # Limit public include paths to src/
 target_include_directories(mag-usb PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 # Enable GNU/POSIX extensions needed for termios, clock_gettime, sigaction
-target_compile_definitions(mag-usb PRIVATE _GNU_SOURCE _DEFAULT_SOURCE)
+target_compile_definitions(mag-usb PRIVATE _GNU_SOURCE _DEFAULT_SOURCE MAG_USB_VERSION="${PROJECT_VERSION}")
 
 if (ENABLE_WEBSOCKET)
     enable_language(CXX)

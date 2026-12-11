@@ -76,7 +76,9 @@
 #define OUTPUT_ERROR        stderr
 #define PPS_TIMEOUTSECS     2.0
 
-#define MAG_USB_VERSION     "0.0.9"
+#ifndef MAG_USB_VERSION
+    #define MAG_USB_VERSION "0.1.0"
+#endif
 #define UTCBUFLEN           64
 #define MAXPATHBUFLEN       PATH_MAX
 #define XYZ_BUFLEN          9

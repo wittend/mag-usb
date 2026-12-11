@@ -53,7 +53,7 @@ Published retained to `<prefix>/<node_id>/config` on connection, so a subscriber
 ```json
 {
   "msg_type": "config",
-  "version": "0.0.9",
+  "version": "0.1.0",
   "node_id": "KD0EAG",
   "maintainer": "Dave Witten, KD0EAG",
   "location": {
